@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.DS_Store
+.idea/
+*.aux
+*.log
+*.out
+*.egg-info/
+build/
+dist/
